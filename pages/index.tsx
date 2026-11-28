@@ -11,7 +11,7 @@ export default function Home({ content }) {
   return (
     <div className="markdown-body">
       <Image 
-        src="/images/Lily Holloway.jpg" 
+        src="/images/Paper made by Lily 2026.jpg" 
         alt="Lily Holloway" 
         width={300} 
         height={300} 
