@@ -7,7 +7,7 @@ export default function Layout({ children }) {
     <div className="bg-super-white">
       <div className="tc mt4">
         <Link href="/" passHref>
-          <Image src="/images/Elsy.png" alt="Home" width={100} height={100} className="br-100 db center mb2" />
+          <Image src="/images/4XWNGZYF45AVRDFZB47QOZPRWI.png" alt="Home" width={100} height={100} className="br-100 db center mb2" />
         </Link>
         <Link href="/" passHref>
           <h1 className="mt3 mb4 f2" style={{ color: 'grey', textDecoration: 'none' }}>{siteConfig.title}</h1>
