@@ -6,8 +6,6 @@ Lily Holloway is a writer from Aotearoa who spends too much time on the internet
 
 Lily is a Fiction Editor at [Gulf Coast Literary Journal](https://gulfcoastmag.org/).
 
-Contact them at [howdy@lilyholloway.co.nz](mailto:howdy@lilyholloway.co.nz).
-
-Follow them on [Twitter](https://www.twitter.com/milfs4minecraft) and [Instagram](https://www.instagram.com/milfs4minecraft/).
+Contact them at [howdy@lilyholloway.co.nz](mailto:howdy@lilyholloway.co.nz). Follow them on [Twitter](https://www.twitter.com/milfs4minecraft) and [Instagram](https://www.instagram.com/milfs4minecraft/).
 
 If you would like to be their friend and/or nemesis and/or penpal, let them know.
