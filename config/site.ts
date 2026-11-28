@@ -1,6 +1,6 @@
 export const siteConfig = {
     title: "Lily Holloway",
-    description: "Poetry and writing by Lily Holloway",
+    description: "Writing by Lily Holloway",
     url: "https://lilyholloway.co.nz",
     signoff: "Lily",
     share: false,
