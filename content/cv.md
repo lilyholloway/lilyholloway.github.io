@@ -16,7 +16,7 @@ Find reviews for AUP New Poets 8 **[here](/books)**
 **[LOAD](https://www.griffithreview.com/articles/load/)**
 
  **Sundog Lit**
-2025
+2024
 **[POOR BEAST](https://sundoglit.com/lily-holloway/)**
 
 ---
@@ -59,13 +59,28 @@ The Pantograph Punch, The Spinoff, Salty Mag, Newsroom
 
 ---
 ## **Awards**
+2026
+Accepted to the McCormack Writing Center Residency (formerly Tin House)
+Inprint C. Glenn Cambor Fellowship 2026–30
+Inprint International Student Fellowship 2026–30
+University of Houston Presidential Fellowship 2026–27
+Shortlisted for the Waiheke Writers Residency
+Shortlisted for the Art Omi: Writers Residency Program
+Shortlisted for the Ireland Wilson Sargeson Fellowship
+Longlisted for the CNZ Randell Cottage Writers Fellowship
+Runner-Up in the Finding Persephone Poetry Competition
+
 2025
 Joyce Carol Oates Award in Poetry (Best Group of Poems by a Graduate Student at Syracuse University)
 Joyce Carol Oates Award in Fiction (Best Short Story by a Graduate Student at Syracuse University)
+Longlisted for the Peter Porter Poetry Prize
+Shortlisted for the McCreight and Houck Smith Fiction Fellowships
+Shortlisted for the Sargeson Prize
 
 2024
 Winner of the Griffith Review Emerging Voices competition
 Second Place in the Black Warrior Review Poetry Competition
+Pushcart Prize Nomination by Sundog Lit & the Gravity of the Thing
 
 2022
 YWCA Aotearoa Y25 Award (25 Under 25 Listing)
@@ -87,7 +102,8 @@ Shortlisted in the Monash Undergraduate Prize for Creative Writing
 
 ---
 ## **Editorial Work**
-Editor-in-Chief for **[Salt Hill](https://salthilljournal.net/)**
+Fiction Editor for **[Gulf Coast Literary Journal](https://gulfcoastmag.org/)**
+Editor-in-Chief for **[Salt Hill](https://salthilljournal.net/)** 2023–25
 Founding Editor for **[eel mag](https://eelmag.com)**
 Assistant Editor for **[a fine line](https://www.poetrysociety.org.nz/afl-home/)** 2021–22
 Executive Editor for **[Interesting Journal](https://natlib.govt.nz/records/35363151?search%5Bi%5D%5Bsubject_text%5D=English+literature+--+Periodicals&search%5Bil%5D%5Bcentury%5D=2000&search%5Bpath%5D=items)** 2021
