@@ -9,3 +9,5 @@ Lily is a Fiction Editor at [Gulf Coast Literary Journal](https://gulfcoastmag.o
 Contact them at [howdy@lilyholloway.co.nz](mailto:howdy@lilyholloway.co.nz).
 
 Follow them on [Twitter](https://www.twitter.com/milfs4minecraft) and [Instagram](https://www.instagram.com/milfs4minecraft/).
+
+If you would like to be their friend and/or nemesis, let them know.
