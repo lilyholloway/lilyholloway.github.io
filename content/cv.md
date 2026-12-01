@@ -74,7 +74,7 @@ Runner-Up in the Finding Persephone Poetry Competition
 Joyce Carol Oates Award in Poetry (Best Group of Poems by a Graduate Student at Syracuse University)
 Joyce Carol Oates Award in Fiction (Best Short Story by a Graduate Student at Syracuse University)
 Syracuse University Graduate Dean’s Award
-Shortlisted for the McCreight and Houck Smith Fiction Fellowships
+Shortlisted for the McCreight and Houck Smith Fiction Fellowships (WICW)
 Shortlisted for the Sargeson Prize
 Longlisted for the Peter Porter Poetry Prize
 
