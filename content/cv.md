@@ -115,6 +115,7 @@ Participant in The Suburban Review's Emerging Editors Workshop 2021
 ## **Other**
 Board Member of Same Same But Different Literary Festival 2021–22
 Board Member of the New Zealand Poetry Society 2021–22
+Youth Board Representative for the New Zealand Society of Authors 2021–22
 
 **[Aotearoa New Zealand Lamplight Residency](https://www.varuna.com.au/online-programs/newzealand)** recipient 2021
 **[NZSA Mentorship](https://web.archive.org/web/20210514005037/https://authors.org.nz/opportunities/nzsa-programmes-and-services/nzsa-mentor-programme/mentee-recipients-of-2021/)** recipient 2021
