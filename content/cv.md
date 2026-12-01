@@ -104,7 +104,8 @@ Shortlisted in the Monash Undergraduate Prize for Creative Writing
 ---
 ## **Editorial Work**
 Fiction Editor for **[Gulf Coast Literary Journal](https://gulfcoastmag.org/)**
-Editor-in-Chief for **[Salt Hill](https://salthilljournal.net/)** 2023–25
+Editor-in-Chief for **[Salt Hill](https://salthilljournal.net/)** 2024–25
+Poetry Editor for **[Salt Hill](https://salthilljournal.net/)** 2023–24
 Founding Editor for **[eel mag](https://eelmag.com)**
 Assistant Editor for **[a fine line](https://www.poetrysociety.org.nz/afl-home/)** 2021–22
 Executive Editor for **[Interesting Journal](https://natlib.govt.nz/records/35363151?search%5Bi%5D%5Bsubject_text%5D=English+literature+--+Periodicals&search%5Bil%5D%5Bcentury%5D=2000&search%5Bpath%5D=items)** 2021
