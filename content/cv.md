@@ -73,9 +73,10 @@ Runner-Up in the Finding Persephone Poetry Competition
 2025
 Joyce Carol Oates Award in Poetry (Best Group of Poems by a Graduate Student at Syracuse University)
 Joyce Carol Oates Award in Fiction (Best Short Story by a Graduate Student at Syracuse University)
-Longlisted for the Peter Porter Poetry Prize
+Syracuse University Graduate Dean’s Award
 Shortlisted for the McCreight and Houck Smith Fiction Fellowships
 Shortlisted for the Sargeson Prize
+Longlisted for the Peter Porter Poetry Prize
 
 2024
 Winner of the Griffith Review Emerging Voices competition
